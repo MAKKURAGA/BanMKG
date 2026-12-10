@@ -138,7 +138,7 @@ html,body{overscroll-behavior-y:none;height:100%;background:var(--bg);color:var(
   <div class="page" id="page-settings">
     <div class="head"><h1>Pengaturan</h1><p>Profil penginput dan data master</p></div>
     <div class="fbody"><div class="card"><h2>Profil penginput</h2>
-      <div class="f"><label>Nama Penginput (dipakai otomatis di semua form) <span class="opt">(opsional)</span></label><select id="setNama"></select></div>
+      <div class="f"><label>Nama Penginput (dipakai otomatis di semua form) <span class="opt">(opsional)</span></label><input id="setNama" type="text" placeholder="Ketik nama penginput" autocomplete="off" autocapitalize="words"></div>
       <button class="btn" id="btnSetSave" type="button">Simpan pengaturan</button></div>
       <div class="warn" id="masterInfo"></div><button class="btn sec" id="btnMaster" type="button" style="margin:0 0 10px">🔄 Ambil data master sekarang</button>
       <button class="btn danger" id="btnClear" type="button">Hapus semua riwayat di HP</button></div>
@@ -534,7 +534,7 @@ $('histList').addEventListener('click', e => {
   $('btnDel').onclick = () => { if (!confirm('Hapus data ini dari HP?')) return; records = records.filter(x => x.id !== r.id); store.set('ban_records', records); $('modal').classList.remove('show'); renderHistory(); updateStats(); };
 });
 $('btnSetSave').onclick = () => {
-  settings.nama = $('setNama').value.trim(); store.set('ban_settings', settings); toast('Pengaturan disimpan'); showPage('home');
+  settings.nama = $('setNama').value.trim().replace(/\s+/g, ' '); store.set('ban_settings', settings); toast('Pengaturan disimpan'); showPage('home');
 };
 $('btnClear').onclick = () => { if (!records.length || !confirm(`Hapus ${records.length} data di HP? Data belum terkirim ke Sheets akan hilang permanen.`)) return; records = []; store.set('ban_records', records); updateStats(); toast('Riwayat dihapus'); };
 
@@ -665,13 +665,7 @@ async function syncAll(silent){
   else if (syncWarn) toast(`⚠ ${ok} input tersimpan, tapi sinkron ke History Ban bermasalah: ${syncWarn}`);
   else toast(`✅ ${ok} input terkirim ke Sheets & History Ban`);
 }
-function fillNama(){
-  const names = MASTER.nama.slice();
-  if (settings.nama && !names.includes(settings.nama)) { settings.nama = ''; store.set('ban_settings', settings); }   // nama yang sudah tidak ada di daftar tidak dipakai lagi
-  $('setNama').innerHTML = '<option value="">-- Pilih Nama --</option>' + names.map(n => `<option>${esc(n)}</option>`).join('');
-  $('setNama').value = settings.nama || '';
-  enhanceSelects($('page-settings')); pickSync($('setNama'));
-}
+function fillNama(){ $('setNama').value = settings.nama || ''; }   // nama penginput diketik manual (bukan dropdown)
 function applyMaster(m){
   if (!m) return;
   Object.keys(MASTER).forEach(k => { if (Array.isArray(m[k]) && m[k].length) MASTER[k] = m[k]; });

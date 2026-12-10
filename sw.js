@@ -4,10 +4,10 @@
 // Tugas: simpan app shell di HP supaya aplikasi bisa DIBUKA tanpa sinyal.
 // Data input & daftar master disimpan oleh index.html sendiri (localStorage),
 // dan dikirim ke Sheets saat aplikasi dibuka dalam keadaan online.
-// Tiap kali index.html diubah & di-upload ulang: NAIKKAN CACHE_NAME (v2 -> v3, dst).
+// Tiap kali index.html diubah & di-upload ulang: NAIKKAN CACHE_NAME (v3 -> v4, dst).
 // ══════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'ban-shell-v2';
+const CACHE_NAME = 'ban-shell-v3';
 const NET_TIMEOUT = 4000;   // ms. Sinyal lambat lebih dari ini → pakai salinan di HP dulu
 const APP_SHELL = [
   './',
