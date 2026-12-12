@@ -22,7 +22,7 @@ html,body{overscroll-behavior-y:none;height:100%;background:var(--bg);color:var(
 .tb-right{margin-left:auto;display:flex;gap:8px}
 .refresh-btn{width:36px;height:36px;background:var(--white);border:1.5px solid var(--border);border-radius:9px;font-size:16px;cursor:pointer}
 .refresh-btn:active{transform:scale(.9)}.refresh-btn.spin{animation:rsp .8s linear infinite;pointer-events:none}@keyframes rsp{to{transform:rotate(360deg)}}
-.sync-btn{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:7px 12px;font:700 12px inherit;cursor:pointer;display:flex;align-items:center;gap:5px}
+.sync-btn{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:7px 12px;font-weight:700;font-size:12px;font-family:inherit;cursor:pointer;display:flex;align-items:center;gap:5px}
 .sync-badge{background:#fff;color:var(--accent);border-radius:20px;padding:1px 6px;font-size:10px;font-weight:800;min-width:16px;text-align:center}
 .page{overscroll-behavior-y:contain;display:none;flex:1;overflow-y:auto;padding-bottom:90px}.page.active{display:block}
 .head{background:var(--white);padding:18px 16px 14px;border-bottom:1px solid var(--border)}
@@ -39,7 +39,7 @@ html,body{overscroll-behavior-y:none;height:100%;background:var(--bg);color:var(
 .act .t{font-weight:800;font-size:17px}.act .s{font-size:12px;color:var(--muted);margin-top:3px}.act .ar{margin-left:auto;font-size:22px;color:var(--accent)}
 .act.lepas .ar{color:var(--na)}.act.ganti .ar{color:var(--ok)}
 .fhead{background:var(--white);border-bottom:1px solid var(--border);padding:14px 20px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:50}
-.back{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:10px 16px;cursor:pointer;font:700 14px inherit}
+.back{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:10px 16px;cursor:pointer;font-weight:700;font-size:14px;font-family:inherit}
 .fhead .ft{font-weight:800;font-size:17px}.fhead .fs{font-size:12px;color:var(--muted)}
 .pill{margin-left:auto;font-size:10px;font-weight:800;border-radius:20px;padding:3px 10px;background:var(--accent-lt);color:var(--accent)}
 .pill.lepas{background:var(--na-lt);color:var(--na)}.pill.ganti{background:var(--ok-lt);color:var(--ok)}
@@ -50,9 +50,9 @@ html,body{overscroll-behavior-y:none;height:100%;background:var(--bg);color:var(
 .note{font-size:12px;color:var(--muted);margin:-4px 0 14px}.hint{font-size:12px;color:var(--muted);margin-top:7px;line-height:1.45}
 .f{margin-bottom:18px}.f label{display:block;font-size:14px;font-weight:600;color:var(--text2);margin-bottom:8px}
 .req{color:var(--nok)}.opt{color:var(--muted);font-weight:400}
-.f input,.f select{width:100%;min-height:50px;padding:13px 16px;font:16px inherit;border:1.5px solid var(--border);border-radius:12px;background:var(--white);color:var(--text)}.f select{-webkit-appearance:none;appearance:none;padding-right:44px;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1.5l6 6 6-6' fill='none' stroke='%231c1917' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 18px center}
+.f input,.f select{width:100%;min-height:50px;padding:13px 16px;font-size:16px;font-family:inherit;border:1.5px solid var(--border);border-radius:12px;background:var(--white);color:var(--text)}.f select{-webkit-appearance:none;appearance:none;padding-right:44px;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1.5l6 6 6-6' fill='none' stroke='%231c1917' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 18px center}
 .f input:focus,.f select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-lt)}
-.datebox{position:relative}.dshow{display:flex;align-items:center;justify-content:space-between;min-height:50px;padding:13px 16px;font:16px inherit;border:1.5px solid var(--border);border-radius:12px;background:var(--white);color:var(--text)}.dshow.ph{color:var(--muted)}.dshow svg{width:18px;height:18px;color:var(--text2)}
+.datebox{position:relative}.dshow{display:flex;align-items:center;justify-content:space-between;min-height:50px;padding:13px 16px;font-size:16px;font-family:inherit;border:1.5px solid var(--border);border-radius:12px;background:var(--white);color:var(--text)}.dshow.ph{color:var(--muted)}.dshow svg{width:18px;height:18px;color:var(--text2)}
 .datebox input[type=date]{position:absolute;inset:0;width:100%;height:100%;min-height:0;opacity:0;cursor:pointer;padding:0;border:0}
 .datebox:focus-within .dshow{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-lt)}
 .f.err .dshow{border-color:var(--nok);background:var(--nok-lt)}
@@ -66,13 +66,13 @@ html,body{overscroll-behavior-y:none;height:100%;background:var(--bg);color:var(
 .combo input.pick-in{cursor:pointer;padding-right:44px;caret-color:transparent;-webkit-tap-highlight-color:transparent;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2357534e' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center}
 .combo-item.on{background:var(--accent-lt);font-weight:700}.combo-item.ph{color:var(--muted)}
 .savebar{position:fixed;left:0;right:0;bottom:0;background:var(--white);border-top:1px solid var(--border);padding:10px 16px;display:none;z-index:90}
-.btn{width:100%;border:0;border-radius:12px;padding:17px;font:800 16px inherit;background:var(--accent);color:#fff;cursor:pointer}
+.btn{width:100%;border:0;border-radius:12px;padding:17px;font-weight:800;font-size:16px;font-family:inherit;background:var(--accent);color:#fff;cursor:pointer}
 .btn:active{background:var(--accent-dk)}.btn.sec{background:var(--bg);color:var(--text);margin-top:8px}.btn.danger{background:var(--nok-lt);color:var(--nok);margin-top:8px}
 .nav{background:var(--white);border-top:1px solid var(--border);display:flex;position:fixed;bottom:0;left:0;right:0;z-index:100}
-.nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;padding:10px 4px 12px;font:600 10px inherit;color:var(--muted);cursor:pointer}
+.nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;padding:10px 4px 12px;font-weight:600;font-size:10px;font-family:inherit;color:var(--muted);cursor:pointer}
 .nav button svg{width:22px;height:22px}.nav button.on{color:var(--accent)}
 .lap-row{display:flex;justify-content:space-between;align-items:center;background:var(--white);border:1.5px solid var(--border);border-radius:10px;padding:11px 14px;margin:0 16px 8px;font-size:13px;font-weight:600}
-.lap-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.lap-range{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-left:auto;justify-content:flex-end}.lap-range input{font:600 13px inherit;border:1.5px solid var(--border);border-radius:10px;padding:8px 10px;background:var(--white);color:var(--text);min-width:0;width:150px}.lap-wa{border:0!important;background:var(--accent)!important;color:#fff!important}.lap-range span{font-size:12px;color:var(--muted);font-weight:700}.lap-range button{border:1.5px solid var(--accent);background:var(--accent-lt);color:var(--accent);font:700 12px inherit;border-radius:10px;padding:9px 12px;cursor:pointer}.lap-row.tap{cursor:pointer}.lap-row.tap:active{background:var(--bg)}.lap-row .arr{color:var(--muted);font-size:11px;margin-right:8px;display:inline-block;transition:transform .15s}.lap-row.open{border-bottom-color:var(--border);margin-bottom:0;border-bottom-left-radius:0;border-bottom-right-radius:0}.lap-row.open .arr{transform:rotate(90deg)}.lap-det{margin:0 16px 10px;padding:10px 12px;background:#fafaf9;border:1.5px solid var(--border);border-top:0;border-radius:0 0 10px 10px;display:none;flex-direction:column;gap:6px}.lap-det.show{display:flex}.lap-chip{background:var(--white);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:9px 12px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:12px;box-shadow:0 1px 2px rgba(0,0,0,.04)}.lap-chip i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--accent-lt);color:var(--accent);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.lap-row .muted{color:var(--muted);font-weight:500}.lap-count{background:var(--accent-lt);color:var(--accent);font-weight:800;font-size:12px;border-radius:20px;padding:2px 10px}
+.lap-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.lap-range{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-left:auto;justify-content:flex-end}.lap-range input{font-weight:600;font-size:13px;font-family:inherit;border:1.5px solid var(--border);border-radius:10px;padding:8px 10px;background:var(--white);color:var(--text);min-width:0;width:150px}.lap-wa{border:0!important;background:var(--accent)!important;color:#fff!important}.lap-range span{font-size:12px;color:var(--muted);font-weight:700}.lap-range button{border:1.5px solid var(--accent);background:var(--accent-lt);color:var(--accent);font-weight:700;font-size:12px;font-family:inherit;border-radius:10px;padding:9px 12px;cursor:pointer}.lap-row.tap{cursor:pointer}.lap-row.tap:active{background:var(--bg)}.lap-row .arr{color:var(--muted);font-size:11px;margin-right:8px;display:inline-block;transition:transform .15s}.lap-row.open{border-bottom-color:var(--border);margin-bottom:0;border-bottom-left-radius:0;border-bottom-right-radius:0}.lap-row.open .arr{transform:rotate(90deg)}.lap-det{margin:0 16px 10px;padding:10px 12px;background:#fafaf9;border:1.5px solid var(--border);border-top:0;border-radius:0 0 10px 10px;display:none;flex-direction:column;gap:6px}.lap-det.show{display:flex}.lap-chip{background:var(--white);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:9px 12px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:12px;box-shadow:0 1px 2px rgba(0,0,0,.04)}.lap-chip i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--accent-lt);color:var(--accent);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.lap-row .muted{color:var(--muted);font-weight:500}.lap-count{background:var(--accent-lt);color:var(--accent);font-weight:800;font-size:12px;border-radius:20px;padding:2px 10px}
 .mini{padding:4px 16px 8px;font-size:11px;color:var(--muted)}
 .hist{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:0 16px 10px;display:flex;gap:10px;align-items:center;cursor:pointer;width:calc(100% - 32px);text-align:left;font:inherit;color:inherit}
 .hist .u{font-weight:800}.hist .m{font-size:11px;color:var(--muted);margin-top:2px}.hist .pill{font-size:10px}
@@ -90,8 +90,16 @@ html,body{overscroll-behavior-y:none;height:100%;background:var(--bg);color:var(
 .sum span:first-child{color:var(--muted)}.sum span:last-child{font-weight:700;text-align:right}
 .warn{background:#fefce8;border:1px solid #fde047;color:#854d0e;border-radius:10px;padding:10px 12px;font-size:12px;margin-bottom:10px}
 .toast{position:fixed;left:50%;top:64px;transform:translateX(-50%);background:var(--text);color:#fff;padding:10px 16px;border-radius:10px;font-size:13px;z-index:300;display:none;max-width:90%}
-.lap-shift{display:flex;gap:8px;padding:12px 16px 0}.lap-shift button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--white);border:1.5px solid var(--border);border-radius:10px;padding:8px 6px;font:600 11px inherit;color:var(--text2);cursor:pointer}.lap-shift button b{font-size:18px;font-weight:800;color:var(--accent)}.lap-shift button.on{background:var(--accent);border-color:var(--accent);color:#fff}.lap-shift button.on b{color:#fff}
+.lap-shift{display:flex;gap:8px;padding:12px 16px 0}.lap-shift button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--white);border:1.5px solid var(--border);border-radius:10px;padding:8px 6px;font-weight:600;font-size:11px;font-family:inherit;color:var(--text2);cursor:pointer}.lap-shift button b{font-size:18px;font-weight:800;color:var(--accent)}.lap-shift button.on{background:var(--accent);border-color:var(--accent);color:#fff}.lap-shift button.on b{color:#fff}
 
+input,select,textarea{font-size:16px!important}
+.combo{scroll-margin-top:120px}
+.lap-sub{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;display:flex;align-items:center;gap:8px;margin-top:4px}
+.lap-det .lap-row.sub{margin:0 0 6px;border:1.5px solid var(--border);border-left:4px solid var(--accent);background:var(--white);color:var(--text);font-weight:700}
+.lap-det .lap-row.sub .arr{color:var(--muted)}
+.lap-det .lap-row.sub .lap-count{background:var(--accent-lt);color:var(--accent)}
+.lap-det .lap-row.sub.open{margin-bottom:0}
+.lap-det .lap-det{margin:0 0 8px 10px;border-color:var(--border);background:#fafaf9}
 </style>
 </head>
 <body>
@@ -263,7 +271,7 @@ function fieldHtml(f){
     el = '<select data-sel="' + f.k + '"><option value="">-- Pilihan --</option>' + list.map(o => { const n = String(o).match(/-?\d+(\.\d+)?/); return `<option value="${esc(n ? n[0] : o)}">${esc(o)}</option>`; }).join('') + '<option value="__lainnya__">Lainnya (ketik manual)</option></select>'
        + `<input name="${f.k}" type="number" inputmode="decimal" min="0" step="any" ${hid} ${ph} autocomplete="off">`;
   } else if (f.t === 'unit' && has) {
-    el = `<div class="combo"><input name="${f.k}" type="text" style="text-transform:uppercase" placeholder="Cari ID unit..." autocomplete="off" autocapitalize="characters" data-combo="${f.k}"><div class="combo-list" id="cl_${f.k}"></div></div>`;
+    el = `<div class="combo"><input name="${f.k}" type="text" style="text-transform:uppercase" placeholder="Cari ID unit..." autocomplete="off" autocapitalize="characters" inputmode="none" data-combo="${f.k}"><div class="combo-list" id="cl_${f.k}"></div></div>`;
   } else if (f.t === 'date') {
     el = `<div class="datebox"><div class="dshow ph" data-dshow="${f.k}"><span>dd-mm-yyyy</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><input name="${f.k}" type="date" autocomplete="off"></div>`;
   } else {
@@ -337,22 +345,51 @@ function unitManual(inp, on){
   if (on) { inp.dataset.manual = '1'; inp.placeholder = UNIT_PH_MANUAL; }
   else { delete inp.dataset.manual; inp.placeholder = UNIT_PH; }
 }
+// Daftar dropdown: tinggi dibatasi sisa layar di atas keyboard/nav; kolom dinaikkan ke dekat atas layar
+const LIST_MAX = 200;   // tinggi maksimum daftar dropdown (px) ≈ 4 item; ubah angka ini kalau mau lebih tinggi/pendek
+function fitList(list){
+  if (!list || list.style.display !== 'block') return;
+  const wrap = list.parentElement, r = wrap.getBoundingClientRect(), vv = window.visualViewport;
+  let bottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
+  const nav = document.querySelector('.nav'); if (nav && nav.offsetParent !== null) bottom = Math.min(bottom, nav.getBoundingClientRect().top);
+  const sb = document.querySelector('.savebar'); if (sb && getComputedStyle(sb).display !== 'none') bottom = Math.min(bottom, sb.getBoundingClientRect().top);
+  list.style.maxHeight = Math.min(LIST_MAX, Math.max(110, Math.floor(bottom - r.bottom - 12))) + 'px';
+}
+function liftField(inp){
+  const wrap = inp.closest('.combo'); if (!wrap) return;
+  const go = () => { wrap.scrollIntoView({ block: 'start', behavior: 'auto' }); fitList(wrap.querySelector('.combo-list')); };
+  go(); setTimeout(go, 350);   // ulang setelah animasi keyboard selesai
+}
+if (window.visualViewport) visualViewport.addEventListener('resize', () => document.querySelectorAll('.combo-list').forEach(fitList));
 function unitSearch(inp){
   const list = $('cl_' + inp.dataset.combo), q = inp.value.trim().toUpperCase();
   if (inp.dataset.manual === '1') { list.style.display = 'none'; return; }   // sudah mode manual → tinggal mengetik
   const m = MASTER.unit.filter(u => u.toUpperCase().includes(q)).slice(0, 200);
   list.innerHTML = (m.length ? m.map(u => `<div class="combo-item" data-val="${esc(u)}">${esc(u)}</div>`).join('') : '<div class="combo-empty">Unit tidak ditemukan di master</div>')
     + '<div class="combo-item" data-val="__lainnya__">Lainnya (ketik manual)</div>';
-  list.style.display = 'block';
+  list.style.display = 'block'; fitList(list);
 }
+function kbOn(inp){   // munculkan keyboard: ganti inputmode lalu fokus ulang
+  inp._switching = true; inp.setAttribute('inputmode', 'text'); inp.blur(); inp.focus();
+  setTimeout(() => { inp._switching = false; }, 400);
+  liftField(inp);
+}
+$('frm').addEventListener('click', e => {   // tap kedua pada ID Unit → keyboard
+  const i = e.target; if (!i.dataset || !i.dataset.combo) return;
+  if (i._first) return;
+  if (i.getAttribute('inputmode') !== 'text') kbOn(i);
+});
 $('frm').addEventListener('input', e => { if (e.target.name === 'tipe') tipeAuto = false; if (e.target.dataset.combo) { delete e.target.dataset.chosen; if (!e.target.value.trim()) unitManual(e.target, false); unitSearch(e.target); } });
 $('frm').addEventListener('focusin', e => {
   const i = e.target; if (!i.dataset.combo) return;
+  i._first = true; setTimeout(() => { i._first = false; }, 400);   // tap pertama = hanya buka daftar
   if (i.dataset.chosen === '1' && i.value.trim()) { setTimeout(() => { try { i.select(); } catch (_) {} }, 0); return; }   // sudah memilih: jangan buka daftar lagi
-  unitSearch(i);
+  unitSearch(i); liftField(i);
 });
 $('frm').addEventListener('focusout', e => {
   const inp = e.target; if (!inp.dataset || !inp.dataset.combo) return;
+  if (inp._switching) return;
+  setTimeout(() => { if (document.activeElement !== inp && inp.dataset.manual !== '1') inp.setAttribute('inputmode', 'none'); }, 250);
   setTimeout(() => {
     const l = $('cl_' + inp.dataset.combo); if (l) l.style.display = 'none';
     const v = inp.value.trim().toUpperCase();
@@ -371,7 +408,7 @@ $('frm').addEventListener('mousedown', e => {
   }
   if (inp.dataset.combo && it.dataset.val === '__lainnya__') {   // ID unit: mode ketik manual (teks yang sudah diketik dipertahankan)
     unitManual(inp, true); it.closest('.combo-list').style.display = 'none'; inp.closest('.f').classList.remove('err');
-    e.preventDefault(); inp.focus(); return;
+    e.preventDefault(); kbOn(inp); return;
   }
   if (inp.dataset.combo) unitManual(inp, false);
   inp.value = it.dataset.val; it.closest('.combo-list').style.display = 'none'; inp.closest('.f').classList.remove('err');
@@ -384,7 +421,7 @@ function seriSuggest(inp){
   const l = $('cl_' + inp.dataset.seri);
   if (!inp.readOnly) { l.style.display = 'none'; return; }   // sudah memilih → tinggal mengetik
   l.innerHTML = MASTER.noSeri.map(x => `<div class="combo-item" data-val="${esc(x)}">${esc(x)}</div>`).join('') + '<div class="combo-item" data-val="__lainnya__">Lainnya (ketik manual)</div>';
-  l.style.display = 'block';
+  l.style.display = 'block'; fitList(l); liftField(inp);
 }
 $('frm').addEventListener('input', e => { const i = e.target; if (i.dataset && i.dataset.seri && !i.value) { i.readOnly = true; seriSuggest(i); } });
 $('frm').addEventListener('click', e => { const i = e.target; if (i.dataset && i.dataset.seri && i.readOnly) seriSuggest(i); });
@@ -417,7 +454,7 @@ function pickOpen(inp){
   document.querySelectorAll('.combo-list').forEach(l => { if (l !== list) l.style.display = 'none'; });
   if (list.style.display === 'block') { list.style.display = 'none'; inp.blur(); return; }   // ketuk lagi = tutup
   list.innerHTML = [...sel.options].map((o, i) => `<div class="combo-item${o.value === '' ? ' ph' : ''}${i === sel.selectedIndex && sel.value !== '' ? ' on' : ''}" data-pi="${i}">${esc(o.text)}</div>`).join('');
-  list.style.display = 'block';
+  list.style.display = 'block'; fitList(list); liftField(inp);
   const on = list.querySelector('.on'); if (on) list.scrollTop = Math.max(0, on.offsetTop - 60);
 }
 document.addEventListener('click', e => { const i = e.target.closest && e.target.closest('input.pick-in'); if (i) pickOpen(i); });
@@ -611,11 +648,31 @@ function renderLaporan(){
   const group = (col, force, src = pasang, withKm = false) => { const m = {}; (force || []).forEach(k => m[k] = []); src.filter(p => p[col]).forEach(p => { const u = p['ID Unit'] + (p['Posisi Ban'] ? (/^\d+$/.test(String(p['Posisi Ban']).trim()) ? ' No ' : ' ') + p['Posisi Ban'] : '') + (withKm && String(p['KM Pasang'] ?? '').trim() !== '' ? ' · KM ' + fmtKm(p['KM Pasang']) : ''); (m[p[col]] = m[p[col]] || []).push(u); }); return Object.entries(m).sort((x,y) => y[1].length - x[1].length); };
   // semua baris bisa diketuk -> tampil daftar unit
   const draw = (id, rows) => $(id).innerHTML = rows.length ? rows.map(([k,it]) => `<div class="lap-row tap" data-lap="1"><span><span class="arr">▶</span>${esc(k)}</span><span class="lap-count">${it.length}</span></div><div class="lap-det">${it.length ? it.map((u, n) => `<div class="lap-chip"><i>${n + 1}.</i><span>${esc(u)}</span></div>`).join('') : '<span class="muted">Belum ada pemakaian</span>'}</div>`).join('') : '<div class="lap-row"><span class="muted">Belum ada data pada tanggal ini</span></div>';
+  // No Seri/Kode Ban: kelompok per kode (R-, K-, E-, dst), di dalamnya dipisah per tipe (12R24 / 12R20)
+  const drawSeri = src => {
+    const TIPE_URUT = ['12R24', '12R20'], kode = {};
+    src.forEach(p => {
+      const sr = String(p['No Seri Ban'] || '').trim().toUpperCase(); if (!sr) return;
+      const m = /^([A-Z]+-)/.exec(sr), k = m ? m[1] : sr;
+      const t = String(p['Tipe Ban'] || '').trim().toUpperCase() || 'Tanpa Tipe';
+      const u = p['ID Unit'] + (p['Posisi Ban'] ? (/^\d+$/.test(String(p['Posisi Ban']).trim()) ? ' No ' : ' ') + p['Posisi Ban'] : '') + ' · ' + sr;
+      ((kode[k] = kode[k] || {})[t] = kode[k][t] || []).push(u);
+    });
+    const rows = Object.entries(kode).map(([k, tp]) => [k, tp, Object.values(tp).reduce((a, b) => a + b.length, 0)]).sort((x, y) => y[2] - x[2]);
+    $('lapSeri').innerHTML = rows.length ? rows.map(([k, tp, total]) => {
+      const tipes = Object.keys(tp).sort((a, b) => { const ia = TIPE_URUT.indexOf(a), ib = TIPE_URUT.indexOf(b); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b); });
+      const tcOf = () => ['var(--accent)', 'var(--accent-lt)'];   // warna tema aplikasi
+      const sum = tipes.map(t => `<span style="color:${tcOf(t)[0]};font-weight:800">${esc(t)}: ${tp[t].length}</span>`).join(' &nbsp;·&nbsp; ');
+      const det = tipes.map(t => { const c = tcOf(t), st = `--tc:${c[0]};--tbg:${c[1]}`;
+        return `<div class="lap-row tap sub" data-lap="1" style="${st}"><span><span class="arr">▶</span>${esc(t)}</span><span class="lap-count">${tp[t].length}</span></div><div class="lap-det" style="${st}">${tp[t].map((u, n) => `<div class="lap-chip"><i>${n + 1}.</i><span>${esc(u)}</span></div>`).join('')}</div>`; }).join('');
+      return `<div class="lap-row tap" data-lap="1"><span><span class="arr">▶</span>${esc(k)}<br><small class="muted" style="font-size:12px;margin-left:19px">${sum}</small></span><span class="lap-count">${total}</span></div><div class="lap-det">${det}</div>`;
+    }).join('') : '<div class="lap-row"><span class="muted">Belum ada data pada tanggal ini</span></div>';
+  };
   lapTipeGroups = group('Tipe Ban', ['12R20','12R24']);
   lapGroups = group('No Seri Ban');
   lapMerekGroups = group('Merek Ban');
   $('lapShift').innerHTML = `<button type="button" class="on" style="pointer-events:none">Semua<b>${lapCnt.all}</b></button>`;
-  draw('lapTipe', lapTipeGroups); draw('lapMerek', lapMerekGroups); draw('lapSeri', lapGroups); draw('lapBanDalam', group('Merek Ban Dalam')); draw('lapLidah', group('Lidah Ban'));
+  draw('lapTipe', lapTipeGroups); draw('lapMerek', lapMerekGroups); drawSeri(pasang); draw('lapBanDalam', group('Merek Ban Dalam')); draw('lapLidah', group('Lidah Ban'));
 }
 function lapReload(){ renderLaporan(); loadLaporan(); }
 $('lapFrom').onchange = $('lapTo').onchange = lapReload;
@@ -627,13 +684,13 @@ $('btnWa').onclick = async () => {
   const tipe = { '12R20': [], '12R24': [] }, kode = {};
   lapPasang.forEach(p => {
     const t = String(p['Tipe Ban'] || '').trim(); if (t) (tipe[t] = tipe[t] || []).push(String(p['ID Unit'] || '-').trim());
-    const sr = String(p['No Seri Ban'] || '').trim().toUpperCase(); if (sr) { const m = /^([A-Z]+-)/.exec(sr), c = m ? m[1] : sr; kode[c] = (kode[c] || 0) + 1; }
+    const sr = String(p['No Seri Ban'] || '').trim().toUpperCase(); if (sr) { const m = /^([A-Z]+-)/.exec(sr), c = m ? m[1] : sr, tt = String(p['Tipe Ban'] || '').trim().toUpperCase() || 'Tanpa Tipe'; kode[c] = kode[c] || { n: 0, t: {} }; kode[c].n++; kode[c].t[tt] = (kode[c].t[tt] || 0) + 1; }
   });
   let t = `📋 *Laporan Pemakaian Ban*\n📅 ${$('lapDate').textContent}\n🔧 Total Pemakaian: ${lapCnt.all} Ban\n`;
   t += `\n*Rincian per Tipe:*\n`;
-  Object.entries(tipe).forEach(([k, ids]) => { t += `• ${k}: ${ids.length} Ban\n` + ids.map((u, n) => `\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0${n + 1}. ${u}\n`).join(''); });
-  const kd = Object.entries(kode).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]);
-  if (kd.length) { t += `\n*Rincian per Kode:*\n`; kd.forEach(([k, n]) => t += `• ${k}: ${n} Ban${KODE_LBL[k] ? ' ' + KODE_LBL[k] : ''}\n`); }
+  Object.entries(tipe).forEach(([k, ids]) => { t += `• ${k}: ${ids.length} Ban\n` + ids.map((u, n) => `\u00A0\u00A0\u00A0\u00A0${n + 1}. ${u}\n`).join(''); });
+  const kd = Object.entries(kode).filter(([, v]) => v.n > 0).sort((a, b) => b[1].n - a[1].n);
+  if (kd.length) { t += `\n*Rincian per Kode:*\n`; kd.forEach(([k, v]) => { t += `• ${k}: ${v.n} Ban${KODE_LBL[k] ? ' ' + KODE_LBL[k] : ''}\n`; Object.entries(v.t).sort((a, b) => b[0].localeCompare(a[0])).forEach(([tp, n]) => t += `\u00A0\u00A0\u00A0\u00A0- ${tp}: ${n} Ban\n`); }); }
   try { await navigator.clipboard.writeText(t); toast('📋 Teks laporan disalin, tinggal tempel di WA'); } catch { toast('Gagal menyalin otomatis'); }
 };
 // ── Sinkron ke Google Sheets ──

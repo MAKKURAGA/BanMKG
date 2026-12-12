@@ -7,7 +7,7 @@
 // Tiap kali index.html diubah & di-upload ulang: NAIKKAN CACHE_NAME (v3 -> v4, dst).
 // ══════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'ban-shell-v3';
+const CACHE_NAME = 'ban-shell-v4';
 const NET_TIMEOUT = 4000;   // ms. Sinyal lambat lebih dari ini → pakai salinan di HP dulu
 const APP_SHELL = [
   './',
